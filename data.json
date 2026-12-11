@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Ram",
+        "age": 40,
+        "address": "Kathmandu"
+    },
+    {
+        "name": "Bob",
+        "age": 30,
+        "address": "Lalitpur"
+    },
+    {
+        "name": "Arthur",
+        "age": 35,
+        "address": "Jhapa"
+    }
+]
