@@ -1,6 +1,6 @@
 import random
 from ErrorHandling import DepositAmountError, WithdrawAmountError
-
+# this is the bank app
 class Bank:
     def __init__(self, name, job, address, initial_balance):
         self.__name = name
